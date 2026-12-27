@@ -1,383 +1,250 @@
-```css
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050d19">
 
-:root {
-  --bg: #071426;
-  --panel: #0d2037;
-  --cyan: #35d9ff;
-  --white: #f3f8ff;
-  --muted: #a3b5ca;
-}
+  <title>SVN Digital Hub | Sri Venkateswara Networld</title>
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
+  <meta name="description" content="Sri Venkateswara Networld — your trusted local digital partner in Rajam, Andhra Pradesh.">
 
-body {
-  background: var(--bg);
-  color: var(--white);
-  font-family: 'Inter', sans-serif;
-}
+  <link rel="stylesheet" href="style.css">
 
-a {
-  text-decoration: none;
-  color: inherit;
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
 
-.navbar {
-  height: 78px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 8%;
-  border-bottom: 1px solid #ffffff12;
-  background: #071426eF;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  backdrop-filter: blur(16px);
-}
+<body>
 
-.logo {
-  font-size: 27px;
-  font-weight: 800;
-  letter-spacing: -1px;
-}
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a class="logo" href="#home">SVN<span>.</span></a>
 
-.logo span {
-  color: var(--cyan);
-}
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#upload">Documents</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-nav {
-  display: flex;
-  gap: 30px;
-}
 
-nav a {
-  font-size: 13px;
-  color: var(--muted);
-  transition: .3s;
-}
+  <main>
 
-nav a:hover {
-  color: var(--cyan);
-}
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
 
-.hero {
-  min-height: 610px;
-  padding: 100px 8%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 50px;
-  background:
-    radial-gradient(circle at 80% 40%, #087eaa30, transparent 35%),
-    linear-gradient(120deg, #071426, #0a1b31);
-}
+      <div class="hero-content">
 
-.hero-content {
-  max-width: 650px;
-}
+        <p class="eyebrow">SRI VENKATESWARA NETWORLD</p>
 
-.eyebrow {
-  color: var(--cyan);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  margin-bottom: 20px;
-}
+        <h1>
+          Your Local Digital Partner.
+          <br>
+          <span>Beyond Boundaries.</span>
+        </h1>
 
-.hero h1 {
-  font-size: clamp(38px, 5vw, 66px);
-  line-height: 1.13;
-  letter-spacing: -2px;
-}
+        <p class="intro">
+          Bringing digital services closer to you.
+          Online applications, document assistance and
+          everyday digital solutions — all in one place.
+        </p>
 
-.hero h1 span {
-  color: var(--cyan);
-}
+        <div class="hero-actions">
 
-.intro {
-  color: var(--muted);
-  max-width: 480px;
-  line-height: 1.8;
-  margin: 25px 0 30px;
-}
+          <a href="#services" class="primary-btn">
+            Explore Services ↗
+          </a>
 
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-}
+          <a href="#upload" class="secondary-btn">
+            Customer Portal
+          </a>
 
-.primary-btn,
-.secondary-btn {
-  padding: 15px 23px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 700;
-}
+        </div>
 
-.primary-btn {
-  background: var(--cyan);
-  color: #061426;
-}
+      </div>
 
-.secondary-btn {
-  border: 1px solid #ffffff35;
-}
 
-.hero-art {
-  width: 340px;
-  height: 340px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  position: relative;
-}
+      <div class="hero-art">
 
-.orbit {
-  position: absolute;
-  border: 1px solid #35d9ff40;
-  border-radius: 50%;
-}
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
 
-.orbit-one {
-  width: 320px;
-  height: 320px;
-}
+        <div class="hub-card">
 
-.orbit-two {
-  width: 260px;
-  height: 260px;
-  border-style: dashed;
-  animation: rotate 25s linear infinite;
-}
+          <div class="hub-icon">✦</div>
 
-@keyframes rotate {
-  to { transform: rotate(360deg); }
-}
+          <h2>SVN DIGITAL</h2>
 
-.hub-card {
-  width: 230px;
-  padding: 35px 20px;
-  text-align: center;
-  border: 1px solid #35d9ff50;
-  border-radius: 20px;
-  background: #102943b8;
-  backdrop-filter: blur(20px);
-  box-shadow: 0 0 65px #00bfff20;
-}
+          <p>Connected to your needs.</p>
 
-.hub-icon {
-  font-size: 43px;
-  color: var(--cyan);
-  margin-bottom: 15px;
-}
+          <div class="status">
+            <span></span>
+            DIGITAL SERVICE HUB
+          </div>
 
-.hub-card h2 {
-  font-size: 20px;
-  letter-spacing: 2px;
-}
+        </div>
 
-.hub-card p {
-  font-size: 11px;
-  color: var(--muted);
-  margin: 12px 0 25px;
-}
+      </div>
 
-.status {
-  font-size: 9px;
-  letter-spacing: 1px;
-  color: var(--cyan);
-}
+    </section>
 
-.status span {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #35e6a2;
-  margin-right: 6px;
-}
 
-.section {
-  padding: 95px 8%;
-  text-align: center;
-}
+    <!-- SERVICES -->
+    <section class="services section" id="services">
 
-.section h2 {
-  font-size: clamp(27px, 4vw, 40px);
-  margin-bottom: 45px;
-  letter-spacing: -1px;
-}
+      <p class="eyebrow">WHAT WE OFFER</p>
 
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-}
+      <h2>Digital services, made simpler.</h2>
 
-.service-card {
-  padding: 30px 22px;
-  text-align: left;
-  border: 1px solid #ffffff14;
-  border-radius: 13px;
-  background: var(--panel);
-  transition: .3s;
-}
+      <div class="service-grid">
 
-.service-card:hover {
-  transform: translateY(-7px);
-  border-color: #35d9ff70;
-}
+        <article class="service-card">
+          <span>01</span>
+          <h3>Online Applications</h3>
+          <p>
+            Assistance with online forms and
+            application-related services.
+          </p>
+        </article>
 
-.service-card span {
-  color: var(--cyan);
-  font-size: 12px;
-}
+        <article class="service-card">
+          <span>02</span>
+          <h3>Document Services</h3>
+          <p>
+            Printing, scanning and document-related
+            assistance.
+          </p>
+        </article>
 
-.service-card h3 {
-  font-size: 17px;
-  margin: 22px 0 12px;
-}
+        <article class="service-card">
+          <span>03</span>
+          <h3>Internet Services</h3>
+          <p>
+            Internet access and computer-based
+            digital services.
+          </p>
+        </article>
 
-.service-card p,
-.upload > p,
-.contact > p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
-}
+        <article class="service-card">
+          <span>04</span>
+          <h3>Digital Assistance</h3>
+          <p>
+            Helpful support for everyday
+            digital requirements.
+          </p>
+        </article>
 
-.upload {
-  background: #0a1b2e;
-}
+      </div>
 
-.upload-panel {
-  max-width: 500px;
-  margin: auto;
-  padding: 40px 25px;
-  border: 1px solid #35d9ff45;
-  border-radius: 16px;
-  background: var(--panel);
-}
+    </section>
 
-.upload-symbol {
-  font-size: 40px;
-  color: var(--cyan);
-  margin-bottom: 15px;
-}
 
-.upload-panel h3 {
-  margin-bottom: 12px;
-}
+    <!-- CUSTOMER DOCUMENT PORTAL -->
+    <section class="upload section" id="upload">
 
-.upload-panel p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.7;
-}
+      <p class="eyebrow">CUSTOMER PORTAL</p>
 
-.upload-panel button {
-  margin-top: 25px;
-  padding: 13px 25px;
-  border: 0;
-  border-radius: 7px;
-  background: #243a50;
-  color: #b9c9d8;
-}
+      <h2>Your documents, handled simply.</h2>
 
-.contact h2 {
-  margin-bottom: 20px;
-}
+      <p>
+        We're preparing a convenient online document
+        submission experience for our customers.
+      </p>
 
-footer {
-  min-height: 100px;
-  padding: 25px 8%;
-  border-top: 1px solid #ffffff15;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-}
+      <div class="upload-panel">
 
-footer p {
-  color: var(--muted);
-  font-size: 12px;
-}
+        <div class="upload-symbol">↑</div>
 
-@media (max-width: 850px) {
-  .hero {
-    flex-direction: column;
-    text-align: center;
-    padding-top: 75px;
-  }
+        <h3>Secure Document Upload</h3>
 
-  .hero-actions {
-    justify-content: center;
-  }
+        <p>
+          Submit documents online and access convenient
+          digital assistance. This feature will launch
+          after secure storage and customer privacy
+          protections are configured.
+        </p>
 
-  .hero-art {
-    width: 280px;
-    height: 280px;
-  }
+        <button type="button" disabled>
+          Coming Soon
+        </button>
 
-  .orbit-one {
-    width: 270px;
-    height: 270px;
-  }
+      </div>
 
-  .orbit-two {
-    width: 220px;
-    height: 220px;
-  }
+    </section>
 
-  .service-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
 
-  nav {
-    gap: 12px;
-  }
+    <!-- ABOUT -->
+    <section class="about section" id="about">
 
-  nav a {
-    font-size: 11px;
-  }
-}
+      <p class="eyebrow">ABOUT OUR BUSINESS</p>
 
-@media (max-width: 500px) {
-  .navbar {
-    padding: 0 5%;
-    height: auto;
-    min-height: 75px;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    padding-top: 12px;
-    padding-bottom: 12px;
-  }
+      <h2>Technology with a local touch.</h2>
 
-  nav {
-    width: 100%;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
+      <p>
+        Sri Venkateswara Networld is focused on making
+        digital services and online assistance more
+        accessible to people in and around Rajam.
+      </p>
 
-  .service-grid {
-    grid-template-columns: 1fr;
-  }
+    </section>
 
-  .section {
-    padding: 70px 6%;
-  }
 
-  footer {
-    flex-direction: column;
-    text-align: center;
-  }
-}
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+      <p class="eyebrow">GET IN TOUCH</p>
+
+      <h2>We're here to help.</h2>
+
+      <p>
+        Sri Venkateswara Networld
+      </p>
+
+      <p>
+        Satya Complex, Palakonda Road,
+        Rajam, Andhra Pradesh.
+      </p>
+
+      <p>
+        Visit our centre for service enquiries
+        and assistance.
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-brand">
+      <a class="logo" href="#home">SVN<span>.</span></a>
+
+      <p>
+        Your Local Digital Partner.
+        Beyond Boundaries.
+      </p>
+    </div>
+
+    <div class="footer-credit">
+
+      <p>
+        © 2026 SVN Digital Hub. All rights reserved.
+      </p>
+
+      <p class="developer-credit">
+        Designed &amp; Developed by
+        <span>M. Sai Janith</span>
+      </p>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
 ```
